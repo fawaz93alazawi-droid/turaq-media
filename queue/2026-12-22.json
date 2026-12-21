@@ -1,37 +1,58 @@
 {
- "post_1300": {
-  "urls": [
-   "https://raw.githubusercontent.com/fawaz93alazawi-droid/turaq-media/main/posts/2026-12-22-payment/1.jpg",
-   "https://raw.githubusercontent.com/fawaz93alazawi-droid/turaq-media/main/posts/2026-12-22-payment/2.jpg",
-   "https://raw.githubusercontent.com/fawaz93alazawi-droid/turaq-media/main/posts/2026-12-22-payment/3.jpg",
-   "https://raw.githubusercontent.com/fawaz93alazawi-droid/turaq-media/main/posts/2026-12-22-payment/4.jpg",
-   "https://raw.githubusercontent.com/fawaz93alazawi-droid/turaq-media/main/posts/2026-12-22-payment/5.jpg",
-   "https://raw.githubusercontent.com/fawaz93alazawi-droid/turaq-media/main/posts/2026-12-22-payment/6.jpg"
-  ],
-  "caption": "ما عندك فيزا؟ عادي 😌\nبتوراك تدفع بزين كاش أو كي كارد بتحويل يدوي.\n١. تكمل طلبك وتشوف المبلغ بالدينار\n٢. تحوّل وترفع صورة الإيصال\n٣. نتأكد من المبلغ، وبعدها نشتري طلبك\n\n🔗 الرابط موجود بالبايو · https://turaq.onrender.com\n\n#توراك #تسوق_من_تركيا #شحن_من_تركيا #تسوق_اونلاين #زين_كاش #كي_كارد #توصيل_العراق #بغداد #البصرة #العراق",
-  "platforms": "both"
- },
- "post_1700": {
-  "urls": [
-   "https://raw.githubusercontent.com/fawaz93alazawi-droid/turaq-media/main/posts/2026-12-22-commission/1.jpg",
-   "https://raw.githubusercontent.com/fawaz93alazawi-droid/turaq-media/main/posts/2026-12-22-commission/2.jpg",
-   "https://raw.githubusercontent.com/fawaz93alazawi-droid/turaq-media/main/posts/2026-12-22-commission/3.jpg",
-   "https://raw.githubusercontent.com/fawaz93alazawi-droid/turaq-media/main/posts/2026-12-22-commission/4.jpg",
-   "https://raw.githubusercontent.com/fawaz93alazawi-droid/turaq-media/main/posts/2026-12-22-commission/5.jpg"
-  ],
-  "caption": "شكد عمولة توراك جملة؟ 🤔\n٣٪ بس على فاتورة الجملة، يدفعها التاجر العراقي.\nفلوس البضاعة تنودع عند شركة الشحن، مو عند توراك.\nوالمحلات بإسطنبول ما تدفع عمولة على طلبك.\n\n🔗 الرابط موجود بالبايو · https://turaq.onrender.com\n\n#توراك #توراك_جملة #جملة_تركيا #ملابس_جملة #جملة_اسطنبول #مرتر #لالالي #تجار_العراق #بغداد #العراق",
-  "platforms": "both"
- },
- "post_2100": {
-  "urls": [
-   "https://raw.githubusercontent.com/fawaz93alazawi-droid/turaq-media/main/posts/2026-12-22-one-cart/1.jpg",
-   "https://raw.githubusercontent.com/fawaz93alazawi-droid/turaq-media/main/posts/2026-12-22-one-cart/2.jpg",
-   "https://raw.githubusercontent.com/fawaz93alazawi-droid/turaq-media/main/posts/2026-12-22-one-cart/3.jpg",
-   "https://raw.githubusercontent.com/fawaz93alazawi-droid/turaq-media/main/posts/2026-12-22-one-cart/4.jpg",
-   "https://raw.githubusercontent.com/fawaz93alazawi-droid/turaq-media/main/posts/2026-12-22-one-cart/5.jpg",
-   "https://raw.githubusercontent.com/fawaz93alazawi-droid/turaq-media/main/posts/2026-12-22-one-cart/6.jpg"
-  ],
-  "caption": "تريد تشكيلة كاملة بس من أكثر من محل؟ 🛒\nبتوراك جملة تجمع موديلات من محلات مرتر وزيتون بورنو ولالالي بسلة وحدة.\nالأسعار بالدينار، والإيداع يكون عند شركة الشحن.\nوهي تتابع طلبك لحد ما يوصل.\n\n🔗 الرابط موجود بالبايو · https://turaq.onrender.com\n\n#توراك #توراك_جملة #جملة_تركيا #ملابس_جملة #جملة_اسطنبول #مرتر #لالالي #تجار_العراق #بغداد #العراق",
-  "platforms": "both"
- }
+  "post_1300": {
+    "urls": [
+      "https://raw.githubusercontent.com/fawaz93alazawi-droid/turaq-media/main/posts/2026-12-22-payment/1.jpg",
+      "https://raw.githubusercontent.com/fawaz93alazawi-droid/turaq-media/main/posts/2026-12-22-payment/2.jpg",
+      "https://raw.githubusercontent.com/fawaz93alazawi-droid/turaq-media/main/posts/2026-12-22-payment/3.jpg",
+      "https://raw.githubusercontent.com/fawaz93alazawi-droid/turaq-media/main/posts/2026-12-22-payment/4.jpg",
+      "https://raw.githubusercontent.com/fawaz93alazawi-droid/turaq-media/main/posts/2026-12-22-payment/5.jpg",
+      "https://raw.githubusercontent.com/fawaz93alazawi-droid/turaq-media/main/posts/2026-12-22-payment/6.jpg"
+    ],
+    "caption": "ما عندك فيزا؟ عادي 😌\nبتوراك تدفع بزين كاش أو كي كارد بتحويل يدوي.\n١. تكمل طلبك وتشوف المبلغ بالدينار\n٢. تحوّل وترفع صورة الإيصال\n٣. نتأكد من المبلغ، وبعدها نشتري طلبك\n\n🔗 الرابط موجود بالبايو · https://turaq.onrender.com\n\n#توراك #تسوق_من_تركيا #شحن_من_تركيا #تسوق_اونلاين #زين_كاش #كي_كارد #توصيل_العراق #بغداد #البصرة #العراق",
+    "platforms": "both"
+  },
+  "post_1700": {
+    "urls": [
+      "https://raw.githubusercontent.com/fawaz93alazawi-droid/turaq-media/main/posts/2026-12-22-commission/1.jpg",
+      "https://raw.githubusercontent.com/fawaz93alazawi-droid/turaq-media/main/posts/2026-12-22-commission/2.jpg",
+      "https://raw.githubusercontent.com/fawaz93alazawi-droid/turaq-media/main/posts/2026-12-22-commission/3.jpg",
+      "https://raw.githubusercontent.com/fawaz93alazawi-droid/turaq-media/main/posts/2026-12-22-commission/4.jpg",
+      "https://raw.githubusercontent.com/fawaz93alazawi-droid/turaq-media/main/posts/2026-12-22-commission/5.jpg"
+    ],
+    "caption": "شكد عمولة توراك جملة؟ 🤔\n٣٪ بس على فاتورة الجملة، يدفعها التاجر العراقي.\nفلوس البضاعة تنودع عند شركة الشحن، مو عند توراك.\nوالمحلات بإسطنبول ما تدفع عمولة على طلبك.\n\n🔗 الرابط موجود بالبايو · https://turaq.onrender.com\n\n#توراك #توراك_جملة #جملة_تركيا #ملابس_جملة #جملة_اسطنبول #مرتر #لالالي #تجار_العراق #بغداد #العراق",
+    "platforms": "both"
+  },
+  "post_2100": {
+    "urls": [
+      "https://raw.githubusercontent.com/fawaz93alazawi-droid/turaq-media/main/posts/2026-12-22-one-cart/1.jpg",
+      "https://raw.githubusercontent.com/fawaz93alazawi-droid/turaq-media/main/posts/2026-12-22-one-cart/2.jpg",
+      "https://raw.githubusercontent.com/fawaz93alazawi-droid/turaq-media/main/posts/2026-12-22-one-cart/3.jpg",
+      "https://raw.githubusercontent.com/fawaz93alazawi-droid/turaq-media/main/posts/2026-12-22-one-cart/4.jpg",
+      "https://raw.githubusercontent.com/fawaz93alazawi-droid/turaq-media/main/posts/2026-12-22-one-cart/5.jpg",
+      "https://raw.githubusercontent.com/fawaz93alazawi-droid/turaq-media/main/posts/2026-12-22-one-cart/6.jpg"
+    ],
+    "caption": "تريد تشكيلة كاملة بس من أكثر من محل؟ 🛒\nبتوراك جملة تجمع موديلات من محلات مرتر وزيتون بورنو ولالالي بسلة وحدة.\nالأسعار بالدينار، والإيداع يكون عند شركة الشحن.\nوهي تتابع طلبك لحد ما يوصل.\n\n🔗 الرابط موجود بالبايو · https://turaq.onrender.com\n\n#توراك #توراك_جملة #جملة_تركيا #ملابس_جملة #جملة_اسطنبول #مرتر #لالالي #تجار_العراق #بغداد #العراق",
+    "platforms": "both"
+  },
+  "post_1100": {
+    "urls": [
+      "https://raw.githubusercontent.com/fawaz93alazawi-droid/turaq-media/main/posts/2026-12-22-iraq-wholesalers-ad/1.jpg"
+    ],
+    "caption": "تاجر جملة داخل العراق؟ 🇮🇶\nخلّي موديلاتك قدام أصحاب المحلات بتوراك.\nتعرض بضاعتك والأسعار بالدينار العراقي، وصاحب المحل يتصفح ويطلب.\nوالدفع؟ المشتري يدفع المبلغ كامل لشركة الشحن المعتمدة عند الاستلام.\nراسلنا واتساب حتى نبدي ويّاك 👇\n\n🔗 https://turaq.onrender.com\n📩 راسلنا واتساب: https://wa.me/905558814353\n\n#توراك_جملة #جملة_العراق #ملابس_جملة #تجار_العراق #توراك #بغداد #البصرة #العراق",
+    "platforms": "fb"
+  },
+  "post_1900": {
+    "urls": [
+      "https://raw.githubusercontent.com/fawaz93alazawi-droid/turaq-media/main/posts/2026-12-22-q-retail-or-wholesale/1.jpg"
+    ],
+    "caption": "سؤال سريع 👇 انت شلون تشتري؟\n١. مفرد: قطعة وحدة من أكثر من 50 متجر تركي\n٢. جملة إسطنبول: بالسرية من محلات مرتر وزيتون بورنو ولالالي\n٣. جملة العراق: من تجار جملة داخل العراق\nاكتب رقم جوابك بالتعليقات، وكلها تلگاها بموقع توراك.\n\n🔗 https://turaq.onrender.com\n📩 راسلنا واتساب: https://wa.me/905558814353\n\n#توراك #توراك_جملة #تسوق_من_تركيا #جملة_اسطنبول #جملة_العراق #تجار_العراق #ملابس_تركية #العراق #بغداد",
+    "platforms": "fb"
+  },
+  "post_2245": {
+    "urls": [
+      "https://raw.githubusercontent.com/fawaz93alazawi-droid/turaq-media/main/posts/2026-12-22-istanbul-dinar/1.jpg"
+    ],
+    "caption": "تشتري جملة من إسطنبول وتحتار بحساب الدولار؟ 💵\nأسعار المحلات بالدولار، بس بتوراك تطلعلك بالدينار العراقي.\nوقبل ما تأكد، تشوف الحد الأدنى للمحل والشحنة ورسوم الخدمة بالسلة.\nحساب واضح من أول خطوة.\n\n🔗 https://turaq.onrender.com\n📩 راسلنا واتساب: https://wa.me/905558814353\n\n#توراك_جملة #جملة_تركيا #جملة_اسطنبول #ملابس_جملة #مرتر #لالالي #تجار_العراق #شحن_من_تركيا #العراق #بغداد",
+    "platforms": "fb"
+  }
 }
